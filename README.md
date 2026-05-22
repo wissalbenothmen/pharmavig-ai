@@ -78,19 +78,19 @@ flowchart LR
 
 ### Cases list
 
-<img src="docs/screenshots/05_cases_list.png" alt="Cases list with severity and reporting deadline." width="640">
+<img src="docs/screenshots/06_cases_list.png" alt="Cases list with severity and reporting deadline." width="640">
 
 ### Literature
 
-<img src="docs/screenshots/06_literature.png" alt="Literature ingestion view." width="640">
+<img src="docs/screenshots/07_literature.png" alt="Literature ingestion view." width="640">
 
 ### Products
 
-<img src="docs/screenshots/07_products.png" alt="Products list with per-product PV history." width="640">
+<img src="docs/screenshots/08_products.png" alt="Products list with per-product PV history." width="640">
 
 ### Analytics
 
-<img src="docs/screenshots/08_analytics.png" alt="Analytics with signal-mix and seriousness-drift trends." width="640">
+<img src="docs/screenshots/05_analytics.png" alt="Analytics with signal-mix and seriousness-drift trends." width="640">
 
 ### Dashboard
 
