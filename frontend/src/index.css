@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg-base:    #06101f;
+  --color-bg-surface: #0a1426;
+  --color-bg-raised:  #101a2e;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-pharma-950 text-slate-100 font-sans antialiased;
+  font-feature-settings: 'cv11', 'ss01';
+  background-image:
+    radial-gradient(60% 80% at 10% 20%, rgba(0,212,170,0.08) 0%, rgba(0,0,0,0) 60%),
+    radial-gradient(50% 70% at 90% 100%, rgba(56,189,248,0.08) 0%, rgba(0,0,0,0) 60%);
+  background-attachment: fixed;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { @apply bg-pharma-950; }
+::-webkit-scrollbar-thumb { @apply bg-pharma-700 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-pharma-600; }
+
+/* Reusable utilities */
+.card {
+  @apply bg-pharma-900/80 backdrop-blur-sm border border-pharma-800 rounded-2xl shadow-card;
+}
+.card-raised {
+  @apply bg-pharma-800/80 backdrop-blur-sm border border-pharma-700 rounded-2xl shadow-card;
+}
+.btn-primary {
+  @apply inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-400 text-pharma-950 font-semibold px-4 py-2 rounded-xl text-sm transition-all shadow-glow-brand;
+}
+.btn-ghost {
+  @apply inline-flex items-center gap-2 bg-pharma-800/60 hover:bg-pharma-700/60 border border-pharma-700 text-pharma-100 px-4 py-2 rounded-xl text-sm transition-all;
+}
+.chip-ai {
+  @apply inline-flex items-center gap-1 text-[10px] font-semibold tracking-wide uppercase bg-gradient-to-r from-brand-500/30 to-accent-violet/30 text-brand-200 border border-brand-700/60 rounded-full px-2 py-0.5;
+}
+.gradient-text {
+  background: linear-gradient(90deg, #00d4aa 0%, #38bdf8 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.06) 50%, rgba(255,255,255,0) 100%);
+  background-size: 200% 100%;
+}
