@@ -15,7 +15,7 @@
     "zustand": "^4.5.2",
     "axios": "^1.7.2",
     "recharts": "^2.12.7",
-    "lucide-react": "^0.390.0"
+    "lucide-react": "^1.16.0"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",
